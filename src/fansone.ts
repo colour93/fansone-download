@@ -110,26 +110,30 @@ export class FansoneApi {
 
     public async getPosts({
         page = 1,
-        limit = 100,
+        limit = 10,
         type = 'all',
         username,
+        lastPostCreatedAt,
     }: {
         page?: number;
         limit?: number;
         type?: 'all' | 'video' | 'picture';
         username: string;
+        lastPostCreatedAt?: string;
     }) {
+        const isFirstRequest = !lastPostCreatedAt;
+        const params = {
+            cache: isFirstRequest ? 4 : 3,
+            ...(isFirstRequest ? { page } : {}),
+            limit,
+            username,
+            uid: this.userInfo.uid,
+            ...(lastPostCreatedAt ? { lastPostCreatedAt } : {}),
+            isEnablePager: false,
+            lang: 'zh',
+        };
         const response = await this.withRetry(
-            () => this.axios.get<BasePageResponse<Post>>('/post', {
-                params: {
-                    page,
-                    limit,
-                    type,
-                    username,
-                    uid: this.userInfo.uid,
-                    isEnablePager: false,
-                },
-            }),
+            () => this.axios.get<BasePageResponse<Post>>('/post', { params }),
             '获取帖子失败',
         );
         if (response.status !== 200 || !response.data.success) {

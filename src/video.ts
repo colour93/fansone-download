@@ -40,6 +40,9 @@ export class Video {
     }
 
     private async getM3u8Url() {
+        if (!this.post.domain) {
+            return `https://video1.fansone.co/static.fansone.co/videos/${this.post.video}/master`;
+        }
 
         switch (this.post.domain) {
             case 'video7.fansone.co':

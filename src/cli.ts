@@ -9,7 +9,6 @@ import type { Post } from './fansone.d.js';
 import { Photo } from './photo.js';
 
 const POST_ID_REGEX = /#FD(\d+)/;
-
 type FilterMode = 'blacklist' | 'whitelist';
 
 const parseRegexInput = (input: string): RegExp => {
@@ -99,11 +98,24 @@ export async function runCli(): Promise<void> {
         },
     })
 
-    const subscriptions = await fansone.getSubscriptions({
+    const subscriptionPageSize = 100;
+    const firstPageSubscriptions = await fansone.getSubscriptions({
         page: 1,
-        limit: 10000000,
+        limit: subscriptionPageSize,
         type: 'subscribing',
     });
+    const subscriptions = {
+        ...firstPageSubscriptions,
+        data: [...firstPageSubscriptions.data],
+    };
+    for (let page = 2; page <= Math.ceil(firstPageSubscriptions.count / subscriptionPageSize); page += 1) {
+        const currentPageSubscriptions = await fansone.getSubscriptions({
+            page,
+            limit: subscriptionPageSize,
+            type: 'subscribing',
+        });
+        subscriptions.data.push(...currentPageSubscriptions.data);
+    }
 
     const { username } = fansone.getUserInfo();
     const downloadedPostIds = await collectDownloadedPostIds(DOWNLOADS_DIR);
@@ -285,25 +297,29 @@ export async function runCli(): Promise<void> {
                     if (shouldDownloadPhotos) {
             // 获取图片 post 列表
             let photoPosts: Post[] = [];
+            const photoPostPageSize = 10;
             console.log(`[${index + 1}/${selectedSubscriptions.length}] ${subscription.username} 正在获取第一页图片帖子列表...`);
             const firstPagePhotoPosts = await fansone.getPosts({
                 page: 1,
-                limit: 100,
+                limit: photoPostPageSize,
                 type: 'picture',
                 username: subscription.username,
             });
             photoPosts.push(...firstPagePhotoPosts.data);
             console.log(`[${index + 1}/${selectedSubscriptions.length}] ${subscription.username} 图片帖子总数: ${firstPagePhotoPosts.count}`);
 
-            for (let page = 2; page <= Math.ceil(firstPagePhotoPosts.count / 100); page++) {
+            let lastPhotoPostCreatedAt = firstPagePhotoPosts.data.at(-1)?.created_at;
+            for (let page = 2; page <= Math.ceil(firstPagePhotoPosts.count / photoPostPageSize); page++) {
                 console.log(`[${index + 1}/${selectedSubscriptions.length}] ${subscription.username} 正在获取第 ${page} 页图片帖子列表...`);
                 const currentPagePhotoPosts = await fansone.getPosts({
                     page,
-                    limit: 100,
+                    limit: photoPostPageSize,
                     type: 'picture',
                     username: subscription.username,
+                    lastPostCreatedAt: lastPhotoPostCreatedAt,
                 });
                 photoPosts.push(...currentPagePhotoPosts.data);
+                lastPhotoPostCreatedAt = currentPagePhotoPosts.data.at(-1)?.created_at;
             }
 
             // 仅保留可以查看的图片
@@ -330,27 +346,32 @@ export async function runCli(): Promise<void> {
                     if (shouldDownloadVideos) {
             // 获取视频 post 列表
             let videoPosts: Post[] = [];
+            const videoPostPageSize = 10;
 
             console.log(`[${index + 1}/${selectedSubscriptions.length}] ${subscription.username} 正在获取第一页视频帖子列表...`);
             const firstPageVideoPosts = await fansone.getPosts({
                 page: 1,
-                limit: 100,
+                limit: videoPostPageSize,
                 type: 'video',
                 username: subscription.username,
             });
+            
             videoPosts.push(...firstPageVideoPosts.data);
 
             console.log(`[${index + 1}/${selectedSubscriptions.length}] ${subscription.username} 视频帖子总数: ${firstPageVideoPosts.count}`);
 
-            for (let page = 2; page <= Math.ceil(firstPageVideoPosts.count / 100); page++) {
+            let lastVideoPostCreatedAt = firstPageVideoPosts.data.at(-1)?.created_at;
+            for (let page = 2; page <= Math.ceil(firstPageVideoPosts.count / videoPostPageSize); page++) {
                 console.log(`[${index + 1}/${selectedSubscriptions.length}] ${subscription.username} 正在获取第 ${page} 页视频帖子列表...`);
                 const currentPageVideoPosts = await fansone.getPosts({
                     page,
-                    limit: 100,
+                    limit: videoPostPageSize,
                     type: 'video',
                     username: subscription.username,
+                    lastPostCreatedAt: lastVideoPostCreatedAt,
                 });
                 videoPosts.push(...currentPageVideoPosts.data);
+                lastVideoPostCreatedAt = currentPageVideoPosts.data.at(-1)?.created_at;
             }
 
             // 仅保留可以查看的视频
