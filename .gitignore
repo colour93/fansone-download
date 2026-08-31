@@ -4,3 +4,5 @@ node_modules/
 config.yaml
 data.json
 .DS_Store
+videoPosts.json
+tsconfig.tsbuildinfo

@@ -27,8 +27,8 @@ importers:
         specifier: ^14.6.6
         version: 14.6.6
       node-av:
-        specifier: ^5.0.3
-        version: 5.0.3
+        specifier: ^5.2.2
+        version: 5.2.2
       p-queue:
         specifier: ^9.1.0
         version: 9.1.0
@@ -407,50 +407,50 @@ packages:
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
 
-  '@seydx/node-av-darwin-arm64@5.0.3':
-    resolution: {integrity: sha512-2FjcxvPqypmKYyKF+uqAX9lRbrM+r+kLY497vd1yHbWwRavGa2nPsxz4G/wjGEjdIhcWMuRFG7MIBW7XSEZ5gw==}
+  '@seydx/node-av-darwin-arm64@5.2.2':
+    resolution: {integrity: sha512-uj8hKggmfckYqRldfRWLT/0wRMhxc31+GMKPeYlL+PeAAfW2UigR0iL06CS/c0qIQRgFC9yMHv5Uc3OrIqJfZw==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm64]
     os: [darwin]
 
-  '@seydx/node-av-darwin-x64@5.0.3':
-    resolution: {integrity: sha512-9csSPnPLEPx7gwedmvO/8gu6fZYkUt38bPaEwa5TS8CF2xzcmTGz5iFDwZAOvfmD9WaLKDy8v0pQycdPTJfpmA==}
+  '@seydx/node-av-darwin-x64@5.2.2':
+    resolution: {integrity: sha512-HMq6BSoplzvH/0IygOQNVSYeWR0YH3SczHp53xgzxtzGtsdQ+2oWFuMr6jwlGGIIE0MrfUIDm+yuzZO2Z1YqpA==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [darwin]
 
-  '@seydx/node-av-linux-arm64@5.0.3':
-    resolution: {integrity: sha512-ohKnABBOGXqdfYphZiu8XBDWftH2B474JwEPvOik0UZjE0cgSoSfouaPM+MqdP5o1u321tPSwWRuoQ6CGLZ7pQ==}
+  '@seydx/node-av-linux-arm64@5.2.2':
+    resolution: {integrity: sha512-AltBFfrGK29GvpvVkm3WgKy+RyrGVFZyISLm11mf+KUk/EhpNJauSPAPaPvVaTlISHAuKXW6AncZusjYUEGJ8A==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm64]
     os: [linux]
 
-  '@seydx/node-av-linux-x64@5.0.3':
-    resolution: {integrity: sha512-X4hZRzHBuVV6ltrY/h1wG9cCz1WoaPrZPaIoyRtR+U3e/Rn9UZkh1L19k/ik92OpP10XxP6WKxabfAcSXqjlMQ==}
+  '@seydx/node-av-linux-x64@5.2.2':
+    resolution: {integrity: sha512-8H5nas3leiFcFT4yNMhuFlIGaYc5+jUFl3I3hFEww/wnLLd+WG3v/uX8lHot8am8P3eZqwX9PHXoVauxfji5lQ==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [linux]
 
-  '@seydx/node-av-win32-arm64-mingw@5.0.3':
-    resolution: {integrity: sha512-dLPLqc5Dxed7G/EAr91/9qF35FUzijsGlkrgrLSsO+z01nMsWpaBdLwWKgxCq5Tm0aLRLcL6wo8ED6czjd/0sA==}
+  '@seydx/node-av-win32-arm64-mingw@5.2.2':
+    resolution: {integrity: sha512-BSQvoyyJKKF2faw0w9YADs9IMYOYXiIEGz/slKfqkYFeAr1AhoPCQmVkIu8U1Knmxnm1XN2xq8ovIYRr7aiUvg==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm64]
     os: [win32]
 
-  '@seydx/node-av-win32-arm64-msvc@5.0.3':
-    resolution: {integrity: sha512-j+C5OEFZkMFNrRVqRivGQQ2ST2LBpSkRz4LTq5gVnczV8BP5obc5Nv0OtCyCAtLnCEoKywm+LYWR5KSv42Xnzw==}
+  '@seydx/node-av-win32-arm64-msvc@5.2.2':
+    resolution: {integrity: sha512-1dvoWam1m6u40ffVGGHjy6Giqh9GsGpooRlY5JLZQWftRRO2frDVIU+qaR2xqdE4xMZ2xoLzcVG1uZRtXvw7sQ==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [arm64]
     os: [win32]
 
-  '@seydx/node-av-win32-x64-mingw@5.0.3':
-    resolution: {integrity: sha512-KVSw6SlFBhI2Z2WP2lQvE/IN9tTy2FAQIIlPHzD7NPc6rH65EFlxUcS4+x3nwZAX6WxeKMjcFgCn+H0t4PBpVw==}
+  '@seydx/node-av-win32-x64-mingw@5.2.2':
+    resolution: {integrity: sha512-mh/n3C/Vm44pDZ0Qn8enKM9Dp32d67tZ1h3s6yL8lbYu6bDyuBET68h+x+Lq+X+PifrNxKczs2gnI3cuKk93Dg==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [win32]
 
-  '@seydx/node-av-win32-x64-msvc@5.0.3':
-    resolution: {integrity: sha512-r7duAqRqMixokS3Rm/voxVoTCxql5GEleK9o+KmQyGSbJwABWVznYDrz4fHz3f+rjtJx+Rfzz0I2CiYbRb1fwA==}
+  '@seydx/node-av-win32-x64-msvc@5.2.2':
+    resolution: {integrity: sha512-abfpaUNj0RK6/tWL2SoXnnhWxvP7HGfeNGZgmJYmVZwCIYQKs6kNcQVF+xPxJedJHYDJuJAI3rOj/2mBK7pPWA==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
     cpu: [x64]
     os: [win32]
@@ -501,10 +501,6 @@ packages:
 
   base64-js@1.5.1:
     resolution: {integrity: sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==}
-
-  big-integer@1.6.52:
-    resolution: {integrity: sha512-QxD8cf2eVqJOOz63z6JIN9BzvVs/dlySa5HGSBH5xtR8dPteIRQnBxxKqkNTiT6jbDTF6jAfrd4oMcND9RGbQg==}
-    engines: {node: '>=0.6'}
 
   bluebird@3.7.2:
     resolution: {integrity: sha512-XpNj6GDQzdfW+r2Wnn7xiSAd7TM3jzkxGXBGTtWKuSXv1xUV+azxAm8jdWZN06QTQk+2N2XB9jRDkvbmQmcRtg==}
@@ -561,11 +557,17 @@ packages:
     resolution: {integrity: sha512-fnULvOpxnC5/Vg3NCiWelDsLiUc9bRwAPs/+LfTLNvetFCtCTN+yQz15C/fs4AwX1R9K5GLtLfn8QW+dWisaAw==}
     engines: {node: '>=0.11'}
 
-  date-fns@4.1.0:
-    resolution: {integrity: sha512-Ukq0owbQXxa/U3EGtsdVBkR1w7KOQ5gIBqdH2hkvknzZPYvBxb/aa6E8L7tmjFtkwZBu3UXBbjIgPo/Ez4xaNg==}
-
   dayjs@1.11.19:
     resolution: {integrity: sha512-t5EcLVS6QPBNqM2z8fakk/NKel+Xzshgt8FFKAn+qwlD1pzZWxh0nVCrvFK7ZDb6XucZeF9z8C7CBWTRIVApAw==}
+
+  debug@4.4.0:
+    resolution: {integrity: sha512-6WTZ/IxCY/T6BALoZHaE4ctp9xm+Z5kY/pzYaCHRFeyVhojxlrm+46y68HA6hr0TcwEssoxNiDEUJQjfPZ/RYA==}
+    engines: {node: '>=6.0'}
+    peerDependencies:
+      supports-color: '*'
+    peerDependenciesMeta:
+      supports-color:
+        optional: true
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
@@ -621,6 +623,9 @@ packages:
 
   eventemitter3@5.0.1:
     resolution: {integrity: sha512-GWkBvjiSZK87ELrYOSESUYeVIc9mvLLf/nXalMOS5dYrgZq9o5OVkbZAVM06CVxYsCwH9BDZFPlQTlPA1j4ahA==}
+
+  fast-deep-equal@3.1.3:
+    resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
 
   follow-redirects@1.15.11:
     resolution: {integrity: sha512-deG2P0JfjrTxl50XGCDyfI97ZGVCxIpfKYmfyrQ54n5FO/0gfIES8C/Psl6kWVDolizcaaxZJnTS0QSMxvnsBQ==}
@@ -789,11 +794,8 @@ packages:
     resolution: {integrity: sha512-WWdIxpyjEn+FhQJQQv9aQAYlHoNVdzIzUySNV1gHUPDSdZJ3yZn7pAAbQcV7B56Mvu881q9FZV+0Vx2xC44VWA==}
     engines: {node: ^18.17.0 || >=20.5.0}
 
-  nano-time@1.0.0:
-    resolution: {integrity: sha512-flnngywOoQ0lLQOTRNexn2gGSNuM9bKj9RZAWSzhQ+UJYaAFG9bac4DW9VHjUAzrOaIcajHybCTHe/bkvozQqA==}
-
-  node-av@5.0.3:
-    resolution: {integrity: sha512-lfzwGQgcLkxEaZDnYC0nBtdwgB2oMMp0K+rlGDlCN3ZokCiHKl37lKwbk9qB0teaRa5n+Ri5mJxr8mFb/tWVew==}
+  node-av@5.2.2:
+    resolution: {integrity: sha512-uon3CnM54pW2yiF0q8t1AKljNxXkUeafobXGyNIpOdGtRz/naqBz/uqX6j+d3IaTPyCHkJvq0SZPtA68XMlNRw==}
 
   node-int64@0.4.0:
     resolution: {integrity: sha512-O5lz91xSOeoXP6DulyHfllpq+Eg00MWitZIbtPfoSEvqIHdl5gfcY6hYzDWnj0qD5tz52PI08u9qUvSVeUBeHw==}
@@ -935,10 +937,6 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  uuid@11.1.0:
-    resolution: {integrity: sha512-0/A9rDy9P7cJ+8w1c9WD9V//9Wj15Ce2MPz8Ri6032usz+NfePxx5AcN3bN+r6ZL6jEo066/yNYB3tn4pQEx+A==}
-    hasBin: true
-
   werift-common@0.0.3:
     resolution: {integrity: sha512-ma3E4BqKTyZVLhrdfTVs2T1tg9seeUtKMRn5e64LwgrogWa62+3LAUoLBUSl1yPWhgSkXId7GmcHuWDen9IJeQ==}
     engines: {node: '>=16'}
@@ -958,8 +956,8 @@ packages:
     resolution: {integrity: sha512-SaGrPvkXIPGHyY58Y8TV6vee3vpYHNyvMTWdu+c6SokG3ob8tfofHLKWdO1Zu3ypNV5pL9bxBuQMzOPM3N34fg==}
     engines: {node: '>=10'}
 
-  werift@0.22.2:
-    resolution: {integrity: sha512-R+dfzOknUiGH8EcxGjWfN4404+Npj4tT1L5HpqZLjw0ARCO0B19i9gAQOo6ESzzTE+L8L1wxb1KIspOeoko+TQ==}
+  werift@0.22.9:
+    resolution: {integrity: sha512-TE9AxskSRWBMYm0MBRllfnKVXQelqC76JCvyolQyVWpmKabfY5BA/cuvkGg+71JWn3QrGih1YWtpIWGPqoxcoA==}
     engines: {node: '>=16'}
 
   wrap-ansi@6.2.0:
@@ -1293,42 +1291,42 @@ snapshots:
 
   '@sec-ant/readable-stream@0.4.1': {}
 
-  '@seydx/node-av-darwin-arm64@5.0.3':
+  '@seydx/node-av-darwin-arm64@5.2.2':
     dependencies:
       unzipper: 0.12.3
     optional: true
 
-  '@seydx/node-av-darwin-x64@5.0.3':
+  '@seydx/node-av-darwin-x64@5.2.2':
     dependencies:
       unzipper: 0.12.3
     optional: true
 
-  '@seydx/node-av-linux-arm64@5.0.3':
+  '@seydx/node-av-linux-arm64@5.2.2':
     dependencies:
       unzipper: 0.12.3
     optional: true
 
-  '@seydx/node-av-linux-x64@5.0.3':
+  '@seydx/node-av-linux-x64@5.2.2':
     dependencies:
       unzipper: 0.12.3
     optional: true
 
-  '@seydx/node-av-win32-arm64-mingw@5.0.3':
+  '@seydx/node-av-win32-arm64-mingw@5.2.2':
     dependencies:
       unzipper: 0.12.3
     optional: true
 
-  '@seydx/node-av-win32-arm64-msvc@5.0.3':
+  '@seydx/node-av-win32-arm64-msvc@5.2.2':
     dependencies:
       unzipper: 0.12.3
     optional: true
 
-  '@seydx/node-av-win32-x64-mingw@5.0.3':
+  '@seydx/node-av-win32-x64-mingw@5.2.2':
     dependencies:
       unzipper: 0.12.3
     optional: true
 
-  '@seydx/node-av-win32-x64-msvc@5.0.3':
+  '@seydx/node-av-win32-x64-msvc@5.2.2':
     dependencies:
       unzipper: 0.12.3
     optional: true
@@ -1382,8 +1380,6 @@ snapshots:
 
   base64-js@1.5.1: {}
 
-  big-integer@1.6.52: {}
-
   bluebird@3.7.2: {}
 
   buffer-crc32@1.0.0: {}
@@ -1436,9 +1432,11 @@ snapshots:
     dependencies:
       '@babel/runtime': 7.28.6
 
-  date-fns@4.1.0: {}
-
   dayjs@1.11.19: {}
+
+  debug@4.4.0:
+    dependencies:
+      ms: 2.1.3
 
   debug@4.4.3:
     dependencies:
@@ -1511,6 +1509,8 @@ snapshots:
       '@esbuild/win32-x64': 0.27.2
 
   eventemitter3@5.0.1: {}
+
+  fast-deep-equal@3.1.3: {}
 
   follow-redirects@1.15.11: {}
 
@@ -1675,23 +1675,19 @@ snapshots:
 
   mute-stream@2.0.0: {}
 
-  nano-time@1.0.0:
-    dependencies:
-      big-integer: 1.6.52
-
-  node-av@5.0.3:
+  node-av@5.2.2:
     dependencies:
       unzipper: 0.12.3
-      werift: 0.22.2
+      werift: 0.22.9
     optionalDependencies:
-      '@seydx/node-av-darwin-arm64': 5.0.3
-      '@seydx/node-av-darwin-x64': 5.0.3
-      '@seydx/node-av-linux-arm64': 5.0.3
-      '@seydx/node-av-linux-x64': 5.0.3
-      '@seydx/node-av-win32-arm64-mingw': 5.0.3
-      '@seydx/node-av-win32-arm64-msvc': 5.0.3
-      '@seydx/node-av-win32-x64-mingw': 5.0.3
-      '@seydx/node-av-win32-x64-msvc': 5.0.3
+      '@seydx/node-av-darwin-arm64': 5.2.2
+      '@seydx/node-av-darwin-x64': 5.2.2
+      '@seydx/node-av-linux-arm64': 5.2.2
+      '@seydx/node-av-linux-x64': 5.2.2
+      '@seydx/node-av-win32-arm64-mingw': 5.2.2
+      '@seydx/node-av-win32-arm64-msvc': 5.2.2
+      '@seydx/node-av-win32-x64-mingw': 5.2.2
+      '@seydx/node-av-win32-x64-msvc': 5.2.2
     transitivePeerDependencies:
       - supports-color
 
@@ -1813,8 +1809,6 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  uuid@11.1.0: {}
-
   werift-common@0.0.3:
     dependencies:
       '@shinyoshiaki/jspack': 0.0.6
@@ -1863,7 +1857,7 @@ snapshots:
       rx.mini: 1.4.0
       turbo-crc32: 1.0.1
 
-  werift@0.22.2:
+  werift@0.22.9:
     dependencies:
       '@fidm/x509': 1.2.1
       '@minhducsun2002/leb128': 1.0.0
@@ -1873,18 +1867,13 @@ snapshots:
       '@shinyoshiaki/jspack': 0.0.6
       aes-js: 3.1.2
       buffer: 6.0.3
-      buffer-crc32: 1.0.0
-      date-fns: 4.1.0
-      debug: 4.4.3
+      debug: 4.4.0
+      fast-deep-equal: 3.1.3
       int64-buffer: 1.1.0
       ip: 2.0.1
-      lodash: 4.17.21
       mp4box: 0.5.4
       multicast-dns: 7.2.5
-      nano-time: 1.0.0
-      turbo-crc32: 1.0.1
       tweetnacl: 1.0.3
-      uuid: 11.1.0
       werift-common: 0.0.3
       werift-dtls: 0.5.7
       werift-ice: 0.2.2
